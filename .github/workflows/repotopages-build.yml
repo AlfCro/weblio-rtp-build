@@ -56,7 +56,7 @@ jobs:
           echo "Using project directory: $PROJECT_DIR"
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v5
         with:
           version: latest
           run_install: false
